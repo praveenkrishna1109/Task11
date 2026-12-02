@@ -1,0 +1,1 @@
+I completed this project on my own. After finishing it, I used ChatGPT to review my code and suggest some improvements. I applied the suggested fixes myself and adjusted the sizes and media queries based on my screen dimensions to make the project responsive.

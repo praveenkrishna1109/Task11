@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Page</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+    <div class="container">
+        <div class="payment-hero">
+            <div class="payment-left">
+                <h4>Checkout</h4>
+                <h3>Contact Details</h3>
+                <div class="input-group">
+                    <label for="email">Email ID</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Email">
+                </div>
+                <h3>Payment</h3>
+                <div class="payment-options">
+                    <div class="payment-methods">
+                        <div class="payment-method">
+                            <div>&#128179;</div>
+                            <p>Card</p>
+                        </div>
+                        <div class="payment-method">
+                            <div>&#8383;</div>
+                            <p>Crypto</p>
+                        </div>
+                        <div class="payment-method">
+                            <div>&#127974;</div>
+                            <p>Bank</p>
+                        </div>
+                        <div class="payment-method"><div>&#8942;</div></div>
+                    </div>
+                    <div class="card-details">
+                        <div class="input-group">
+                            <label for="card-number">Card Number</label>
+                            <input type="text" inputmode="numeric" id="card-number" maxlength="16" name="number" placeholder="Enter Card number">
+                        </div>
+                        <div class="input-groups">
+                            <div class="input-group">
+                                <label for="expiry">Expiry</label>
+                                <input type="text" inputmode="numeric" id="expiry" maxlength="5" name="expiry" placeholder="MM/YY">
+                            </div>
+                            <div class="input-group">
+                                <label for="cvc">CVC</label>
+                                <input type="text" inputmode="numeric" id="cvc" maxlength="3" name="cvc" placeholder="&#183;&#183;&#183;">
+                            </div>
+                        </div>
+                        <div class="input-groups">
+                            <div class="input-group">
+                                <label for="country">Country</label>                 
+                                <select id="country" name="country">
+                                    <option value="">Select Country</option>
+                                    <option value="india" selected>India</option>
+                                    <option value="usa">United States</option>
+                                    <option value="uk">United Kingdom</option>
+                                    <option value="canada">Canada</option>
+                                    <option value="australia">Australia</option>
+                                    <option value="germany">Germany</option>
+                                    <option value="france">France</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label for="zip">ZIP</label>
+                                <input type="text" inputmode="numeric" id="zip" maxlength="6" name="zip" placeholder="xxxx">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="payment-right">
+                <h2>Order Summary</h2>
+                <div class="pay-right">
+                    <div class="pay-right-upper">
+                        <div class="pay-right-section">
+                            <label for="coupon">Enter Coupon Code</label><br>
+                            <div class="coupon-section">
+                                <input type="text" id="coupon" name="coupon" placeholder="COUPON CODE">
+                                <button type="button">Apply Coupon</button>
+                            </div>
+                            <div class="pay-prices">
+                                <div class="pay-price">
+                                    <p>Sub Total</p>
+                                    <p>&#8377;4,700</p>
+                                </div>
+                                <div class="pay-price">
+                                    <p>Taxes(if applicable)</p>
+                                    <p>&#8377;199</p>
+                                </div>
+                                <div class="pay-price">
+                                    <p>Discount</p>
+                                    <p>&#8377;0</p>
+                                </div>
+                                <div class="pay-price total">
+                                    <p>Total</p>
+                                    <p>&#8377;4,999</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="pay-right-lower">Pay Now &#8377;4,999</button>
+                    <div class="pay-lower-images">
+                        <img src="data:image/jpeg;base64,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" height="50rem" width="75rem" alt="secure image">
+                        <img src="https://sellonboard.com/wp-content/uploads/2021/09/razorpay.png" height="50rem" width="100rem" alt="Razorpay Image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUi5HTZUiemrGMdY2PdxyIqGKpo8ccov5bWJsKlk_KIA&s=10" height="25rem" width="50rem" alt="secure image2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
